@@ -1,4 +1,4 @@
-**Privacy Policy **
+**Privacy Policy**
 
 Your privacy is important to InsTube Video Player. Our Privacy Policy covers how we collect, use, disclose, transfer, and store your information. We hope our policy is straightforward and easy-to-understand. Please take a minute to review the details of our privacy practices below.
 
